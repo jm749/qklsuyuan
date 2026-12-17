@@ -1,0 +1,12 @@
+# 依赖
+node_modules/
+
+# 运行时数据（节点账本、本地私钥缓存）
+backend/.devdata/
+.screenshots/.tmp/
+
+# 日志与临时文件
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
